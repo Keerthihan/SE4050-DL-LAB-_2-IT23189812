@@ -1,0 +1,16 @@
+Results (5000 iterations each):
+1 hidden unit  : 67.5 %
+2 hidden units : 67.25 %
+3 hidden units : 90.75 %
+4 hidden units : 90.5 %
+5 hidden units : 91.25 %
+20 hidden units: 90.5 %
+50 hidden units: 90.75 %
+
+1. What happens when you increase the number of hidden units in the neural network?
+
+When the number of hidden units increases, the model can learn more complex patterns from the dataset. The accuracy improves significantly when increasing the hidden units from 1 or 2 to 3, 4, and 5 hidden units. The accuracy increases from around 67% to above 90%.
+
+2. Does increasing the hidden layer size always improve the prediction accuracy?
+
+No. Increasing the hidden layer size does not always improve accuracy. In this experiment, the best accuracy was achieved with 5 hidden units (91.25%). Increasing the hidden units further to 20 and 50 did not improve performance significantly and slightly reduced accuracy.
